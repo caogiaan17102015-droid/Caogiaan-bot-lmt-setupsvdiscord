@@ -1,0 +1,13 @@
+{
+  "name": "caogiaan-discord-bot",
+  "version": "1.0.0",
+  "description": "Bot setup server Discord tieng Viet",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "dotenv": "^16.4.7"
+  }
+}
